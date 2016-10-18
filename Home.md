@@ -36,25 +36,27 @@
     -   React Native Aufrufe könnte man via Swagger generieren
     -   (Arduino per App hinzufügen (lokale Adresse)
 
-## Web application
+## React Native App
 
 ### Libraries
 * i18n: Internationalisierung (<https://github.com/AlexanderZaytsev/react-native-i18n>)
 * tbd: Storage
 * react-native-push-notification: Push Notifications (<https://github.com/zo0r/react-native-push-notification>)
 
-## Server
+## Weitere Architekturkomponenten
+
+### Server
 
 *   kommuniziert mit App
 *   fragt in regelmäßigen Intervallen (z.B. 1h) Trockenheitswerte ab
 *   Kann Pflanzenbewässerung übernehmen
 
-## Frameworks
+#### Frameworks
 
 *   Django
 *   Celery für Background-Jobs
 
-### REST-API
+#### REST-API
 
 *   `GET /plant`: Gibt alle Pflanzen zurück
 *   `GET /plant/{id}`: Gibt diese eine Pflanze zurück
@@ -62,15 +64,15 @@
 *   `DELETE /plant/{id}`: Löscht Pflanze
 *   `POST /plant/{id}/water/{waterAmount}`: Gießt Pflanze
 
-### Async Methoden
+#### Async Methoden
 
 *   Pflanze gießen
 
-### Background Jobs
+#### Background Jobs
 
 *   Regelmäßig Trockenheitswerte zu Pflanzen abfragen
 
-## Arduino
+### Arduino
 *   REST-Methoden
     -   `GET plants?params={pinOfPlant}`: Rufe Trockenwert der Pflanze ab
     -   `GET activateSensors`: Aktiviere Trockenheitssensoren
