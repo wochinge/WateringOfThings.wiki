@@ -6,13 +6,10 @@
 *   Pflanze muss individuell versorgt werden (siehe Problem Basilikum - Kaktus)
 *   Arduino, Server müssen nur 1x in Betrieb genommen werden. Nachfolgende Änderungen werden
     alle mittels der App gemacht
-*   App muss internationalisiert sein (wenn nicht von Anfang an, dann ist das später ein ewiges
-    Gefrickel) <https://github.com/AlexanderZaytsev/react-native-i18n>
+*   App muss internationalisiert sein <https://github.com/AlexanderZaytsev/react-native-i18n>
 
 ## Todos
 
-*   Github-Repository aufmachen
-*   Server Frameworks besprechen
 *   React Native einarbeiten
 *   Design / Navigation grob absprechen
 *   Entwicklungsumgebung React Native (mit Linter)
@@ -30,6 +27,7 @@
     -   Steht bei so und soviel Grad
 *   Benachrichtigung, falls Pflanze zu trocken
 *   Server und App müssen Basic Authentication nutzen. Kein Fremder gießt meinen Garten.
+*   Die vom Nutzer bereitgestellten Daten für den Server etc. werden auf dem Gerät gespeichert
 *   Optional:
     -   Diagramm bzgl. Trockenheitsverlauf der Pflanze
     -   Server-App-Kommunikation via HTTPS (Low-Low-Prio)
