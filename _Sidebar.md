@@ -1,1 +1,7 @@
 [Ziele](#Ziele)
+[Todos](#Todos)
+[User-Stories](#User-Stories)
+[Server](Server)
+[Arduino](#Arduino)
+[Objekte](#Objekte)
+[Fragen](#Fragen)
