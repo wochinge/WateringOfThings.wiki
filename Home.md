@@ -36,6 +36,13 @@
     -   React Native Aufrufe könnte man via Swagger generieren
     -   (Arduino per App hinzufügen (lokale Adresse)
 
+## Web application
+
+### Libraries
+* i18n: Internationalisierung (<https://github.com/AlexanderZaytsev/react-native-i18n>)
+* tbd: Storage
+* tbd: Push Notifications
+
 ## Server
 
 *   kommuniziert mit App
