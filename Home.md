@@ -79,14 +79,14 @@
 
 ## Objekte
 
-*   Pflanze
-    -   ID
-    -   Name
-    -   Pin (genauer: Pin des Sensors auf arduino)
-    -   degree
-    -   MoistureValues: List
-    -   moistureThreshold: Schwellwert für Pflanze ab der eine Trockenheitswarnung kommt
-    -   evtl. Foto (würde aber glaub ich lokal auf Smartphone reichen)
+| Plant             | Datatype | Comment |
+|-------------------|----------|---------|
+| id                |          | ID of plant in database |
+| name              |          | Name of the plant given by user |
+| pin               |          | Pin of moisture sensor on the Arduino |
+| moistureValues    |          | List of measured moisture values |
+| moistureThreshold |          | Threshold for moisture, which defines when the plant is too dry |
+
 *   MoistureValue
     -   ID
     -   Date
