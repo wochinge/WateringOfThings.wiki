@@ -1,1 +1,1 @@
-[Ziele](wiki#Ziele)
+[Ziele](#Ziele)
