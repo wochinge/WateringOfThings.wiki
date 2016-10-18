@@ -79,7 +79,8 @@
 
 ## Objekte
 
-| Plant             | Datatype | Comment |
+### Plant
+| Field             | Datatype | Comment |
 |-------------------|----------|---------|
 | id                |          | ID of plant in database |
 | name              | String   | Name of the plant given by user |
@@ -87,7 +88,8 @@
 | moistureValues    | List     | List of measured moisture values |
 | moistureThreshold | Integer  | Threshold for moisture, which defines when the plant is too dry |
 
-| MoistureValue     | Datatype | Comment |
+### MoistureValue
+| Field             | Datatype | Comment |
 |-------------------|----------|---------|
 | id                |          | ID of measured value in db |
 | date              |          | date when the value was taken |
