@@ -41,7 +41,7 @@
 ### Libraries
 * i18n: Internationalisierung (<https://github.com/AlexanderZaytsev/react-native-i18n>)
 * tbd: Storage
-* tbd: Push Notifications
+* react-native-push-notification: Push Notifications (<https://github.com/zo0r/react-native-push-notification>)
 
 ## Server
 
