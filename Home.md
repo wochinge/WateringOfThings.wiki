@@ -1,0 +1,96 @@
+# WebApps-Projekt
+
+## Ziele
+
+*   Bewässerung der Pflanzen während dem Urlaub (ansonsten per Hand)
+*   Pflanze muss individuell versorgt werden (siehe Problem Basilikum - Kaktus)
+*   Arduino, Server müssen nur 1x in Betrieb genommen werden. Nachfolgende Änderungen werden
+    alle mittels der App gemacht
+*   App muss internationalisiert sein (wenn nicht von Anfang an, dann ist das später ein ewiges
+    Gefrickel) <https://github.com/AlexanderZaytsev/react-native-i18n>
+
+## Todos
+
+*   Github-Repository aufmachen
+*   Server Frameworks besprechen
+*   React Native einarbeiten
+*   Design / Navigation grob absprechen
+*   Entwicklungsumgebung React Native (mit Linter)
+
+## User-Stories
+
+*   sehen, welche Pflanze Wasser braucht
+*   Pflanze gießen
+*   Server per App hinzufügen (Adresse) + Passwort
+*   Pflanze hinzufügen
+    -   Name
+    -   Bild
+    -   Trockenheitsschwellwert
+    -   Hallo, ich habe gerade einen Pflanzensensor über Port x angesteckt
+    -   Steht bei so und soviel Grad
+*   Benachrichtigung, falls Pflanze zu trocken
+*   Server und App müssen Basic Authentication nutzen. Kein Fremder gießt meinen Garten.
+*   Optional:
+    -   Diagramm bzgl. Trockenheitsverlauf der Pflanze
+    -   Server-App-Kommunikation via HTTPS (Low-Low-Prio)
+    -   Push-Nachricht ala: Hey Dodo, Tobi hat gerade die Pflanzen gegossen
+    -   Browsable-API: Ist soweit ich weiß standardmäßig bei Django dabei
+    -   React Native Aufrufe könnte man via Swagger generieren
+    -   (Arduino per App hinzufügen (lokale Adresse)
+
+## Server
+
+*   kommuniziert mit App
+*   fragt in regelmäßigen Intervallen (z.B. 1h) Trockenheitswerte ab
+*   Kann Pflanzenbewässerung übernehmen
+
+## Frameworks
+
+*   Django
+*   Celery für Background-Jobs
+
+### REST-API
+
+*   `GET /plant`: Gibt alle Pflanzen zurück
+*   `GET /plant/{id}`: Gibt diese eine Pflanze zurück
+*   `POST /plant:` Neue Pflanze erstellen
+*   `DELETE /plant/{id}`: Löscht Pflanze
+*   `POST /plant/{id}/water/{waterAmount}`: Gießt Pflanze
+
+### Async Methoden
+
+*   Pflanze gießen
+
+### Background Jobs
+
+*   Regelmäßig Trockenheitswerte zu Pflanzen abfragen
+
+## Arduino
+*   REST-Methoden
+    -   `GET plants?params={pinOfPlant}`: Rufe Trockenwert der Pflanze ab
+    -   `GET activateSensors`: Aktiviere Trockenheitssensoren
+    -   `GET moveServoTo?params={degree}`: Bewegt den Schlauch um so und so viel Grad
+    -   `GET water?params={timespan}`: Schaltet Pumpe für den Intervall an
+
+## Objekte
+
+*   Pflanze
+    -   ID
+    -   Name
+    -   Pin (genauer: Pin des Sensors auf arduino)
+    -   degree
+    -   MoistureValues: List
+    -   moistureThreshold: Schwellwert für Pflanze ab der eine Trockenheitswarnung kommt
+    -   evtl. Foto (würde aber glaub ich lokal auf Smartphone reichen)
+*   MoistureValue
+    -   ID
+    -   Date
+    -   value
+
+## Fragen
+
+*   Findet Server Arduino von alleine? Oder gibt man in der App die Adresse an?
+*   Pflanze aus Datenbank löschen oder inaktiv setzen?
+*   Testing?
+*   Finde ein gezieltes Abfragen von Trockenheitswerten via App nicht nötig, da die ja eh
+    regelmäßig abgefragt werden und das dann für mich keinen wirklich Mehrwert hat, falls man Zwischenwerte hat
