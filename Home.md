@@ -82,15 +82,16 @@
 | Plant             | Datatype | Comment |
 |-------------------|----------|---------|
 | id                |          | ID of plant in database |
-| name              |          | Name of the plant given by user |
-| pin               |          | Pin of moisture sensor on the Arduino |
-| moistureValues    |          | List of measured moisture values |
-| moistureThreshold |          | Threshold for moisture, which defines when the plant is too dry |
+| name              | String   | Name of the plant given by user |
+| pin               | Integer  | Pin of moisture sensor on the Arduino |
+| moistureValues    | List     | List of measured moisture values |
+| moistureThreshold | Integer  | Threshold for moisture, which defines when the plant is too dry |
 
-*   MoistureValue
-    -   ID
-    -   Date
-    -   value
+| MoistureValue     | Datatype | Comment |
+|-------------------|----------|---------|
+| id                |          | ID of measured value in db |
+| date              |          | date when the value was taken |
+| value             | Integer  | measured value itself |
 
 ## Fragen
 
