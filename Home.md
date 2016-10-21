@@ -11,7 +11,6 @@
 ## Todos
 
 *   React Native einarbeiten
-*   Design / Navigation grob absprechen
 *   Entwicklungsumgebung React Native (mit Linter)
 
 ## User-Stories
