@@ -58,11 +58,11 @@
 
 #### REST-API
 
-*   `GET /plant`: Gibt alle Pflanzen zurück
-*   `GET /plant/{id}`: Gibt diese eine Pflanze zurück
-*   `POST /plant:` Neue Pflanze erstellen
-*   `DELETE /plant/{id}`: Löscht Pflanze
-*   `POST /plant/{id}/water/{waterAmount}`: Gießt Pflanze
+*   `GET /arduino/<arduinoID>/plant`: Gibt alle Pflanzen zurück
+*   `GET /arduino/<arduinoID>/plant/{id}`: Gibt diese eine Pflanze zurück
+*   `POST /arduino/<arduinoID>/plant:` Neue Pflanze erstellen
+*   `DELETE /arduino/<arduinoID>/plant/{id}`: Löscht Pflanze
+*   `POST /arduino/<arduinoID>/plant/{id}/water/{waterAmount}`: Gießt Pflanze
 
 #### Async Methoden
 
