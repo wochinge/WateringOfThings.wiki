@@ -57,11 +57,11 @@
 
 #### REST-API
 
-*   `GET /arduino/<arduinoID>/plant`: Gibt alle Pflanzen zurück
-*   `GET /arduino/<arduinoID>/plant/{id}`: Gibt diese eine Pflanze zurück
-*   `POST /arduino/<arduinoID>/plant:` Neue Pflanze erstellen
-*   `DELETE /arduino/<arduinoID>/plant/{id}`: Löscht Pflanze
-*   `POST /arduino/<arduinoID>/plant/{id}/water/{waterAmount}`: Gießt Pflanze
+*   `GET /microController/<controllerID>/plant`: Gibt alle Pflanzen zurück
+*   `GET /microController/<controllerID>/plant/{id}`: Gibt diese eine Pflanze zurück
+*   `POST /microController/<controllerID>/plant:` Neue Pflanze erstellen
+*   `DELETE /microController/<controllerID>/plant/{id}`: Löscht Pflanze
+*   `POST /microController/<controllerID>/plant/{id}/water/{waterAmount}`: Gießt Pflanze
 
 #### Async Methoden
 
@@ -79,6 +79,11 @@
     -   `GET water?params={timespan}`: Schaltet Pumpe für den Intervall an
 
 ## Objekte
+
+### MicroController
+| Field             | Datatype | Comment |
+|-------------------|----------|---------|
+| id                |          | ID of plant in database |
 
 ### Plant
 | Field             | Datatype | Comment |
