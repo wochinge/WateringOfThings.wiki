@@ -57,11 +57,14 @@
 
 #### REST-API
 
-*   `GET /microController/<controllerID>/plant`: Gibt alle Pflanzen zurück
-*   `GET /microController/<controllerID>/plant/{id}`: Gibt diese eine Pflanze zurück
-*   `POST /microController/<controllerID>/plant:` Neue Pflanze erstellen
-*   `DELETE /microController/<controllerID>/plant/{id}`: Löscht Pflanze
-*   `POST /microController/<controllerID>/plant/{id}/water/{waterAmount}`: Gießt Pflanze
+*   `POST WateringOfThings/microController`: Erstellt Microcontroller
+*   `GET WateringOfThings/microController/{controllerID}/plant`: Gibt alle Pflanzen zurück
+*   `GET WateringOfThings/microController/{controllerID}/plant/{id}`: Gibt diese eine Pflanze zurück
+*   `POST WateringOfThings/microController/{controllerID}/plant:` Neue Pflanze erstellen
+*   `DELETE WateringOfThings/microController/{controllerID}/plant/{id}`: Löscht Pflanze
+*   `POST WateringOfThings/microController/{controllerID}/plant/{id}/water/{waterAmount}`: Gießt Pflanze
+*   `GET WateringOfThings/microController/{controllerID}/plant/{id}/moisture`: Gibt alle Feuchtigkeitswerte der
+     Pflanze zurück
 
 #### Async Methoden
 
