@@ -75,11 +75,7 @@
 *   Regelmäßig Trockenheitswerte zu Pflanzen abfragen
 
 ### Arduino
-*   REST-Methoden
-    -   `GET plants?params={pinOfPlant}`: Rufe Trockenwert der Pflanze ab
-    -   `GET activateSensors`: Aktiviere Trockenheitssensoren
-    -   `GET moveServoTo?params={degree}`: Bewegt den Schlauch um so und so viel Grad
-    -   `GET water?params={timespan}`: Schaltet Pumpe für den Intervall an
+*   Kommuniktion via mqtt (Doku tbd)
 
 ## JSONs
 
