@@ -81,9 +81,9 @@
     -   `GET moveServoTo?params={degree}`: Bewegt den Schlauch um so und so viel Grad
     -   `GET water?params={timespan}`: Schaltet Pumpe für den Intervall an
 
-## Objekte
+## JSONs
 
-### MicroController
+### MicroController (zur Erstellung)
 | Field             | Datatype | Comment |
 |-------------------|----------|---------|
 | id                |          | ID of plant in database |
@@ -94,7 +94,7 @@
 | id                |          | ID of plant in database |
 | name              | String   | Name of the plant given by user |
 | pin               | Integer  | Pin of moisture sensor on the Arduino |
-| moistureValues    | List     | List of measured moisture values |
+| latestMoistureValue| Float   | Latest value of moisture which was sent by the microcontroller |
 | moistureThreshold | Integer  | Threshold for moisture, which defines when the plant is too dry |
 
 ### MoistureValue
