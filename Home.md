@@ -48,7 +48,7 @@ brew install Caskroom/cask/intel-haxm
 export ANDROID_HOME=/usr/local/Cellar/android-sdk/<version>/
 export PATH=${PATH}:${ANDROID_HOME}/tools
 ```
-2.  Download Android dependencies using Android SDK Manager
+3.  Download Android dependencies using Android SDK Manager
     1.  Start Android SDK Manager with the following command
     ```bash
     android
@@ -58,14 +58,14 @@ export PATH=${PATH}:${ANDROID_HOME}/tools
         *   Intel x86 Atom_64 System Image (Android 5.1.1)
         *   Android Support Repository (Extras)
         *   Android SDK Build-Tools 23.0.1 (Tools)
-3.  Create and start a virtual device
+4.  Create and start a virtual device
     1.  Open Android Virtual Device Manager (AVD)
     ```bash
     android avd
     ```
     2.  Create a device choosing target 5.1.1 and the downloaded system Image
     3.  Start device
-4.  Start the app
+5.  Start the app
 ```bash
 react-native android # only for first start
 react-native run-android
