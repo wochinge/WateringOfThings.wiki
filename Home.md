@@ -39,10 +39,10 @@
 
 ### Setting up Android environment
 1.  Install Android-SDK and Hardware Acceleration
-    ```bash
-    brew install android-sdk
-    brew install Caskroom/cask/intel-haxm
-    ```
+```bash
+brew install android-sdk
+brew install Caskroom/cask/intel-haxm
+```
 2.  Set environment variables (to persist put it in ~/.bash_profile (Mac))
 ```bash
 export ANDROID_HOME=/usr/local/Cellar/android-sdk/<version>/
