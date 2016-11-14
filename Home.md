@@ -62,16 +62,16 @@
         *   Android SDK Build-Tools 23.0.1 (Tools)
 4.  Create and start a virtual device
     1.  Open Android Virtual Device Manager (AVD)
-    ```bash
-    android avd
-    ```
+      ```bash
+      android avd
+      ```
     2.  Create a device choosing target 5.1.1 and the downloaded system Image
     3.  Start device
 5.  Start the app
-```bash
-react-native android # only for first start
-react-native run-android
-```
+  ```bash
+  react-native android # only for first start
+  react-native run-android
+  ```
 ### Libraries
 *   i18n: Internationalisierung (<https://github.com/AlexanderZaytsev/react-native-i18n>)
 *   tbd: Storage
