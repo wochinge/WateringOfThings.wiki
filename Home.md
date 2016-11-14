@@ -118,7 +118,7 @@
 
 | Field             | Datatype | Comment |
 |-------------------|----------|---------|
-| id                |          | ID of plant in database |
+| id                |          |         |
 
 ### Plant
 | Field             | Datatype | Comment |
