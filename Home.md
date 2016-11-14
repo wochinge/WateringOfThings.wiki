@@ -46,15 +46,19 @@
   ```
 
 2.  Set environment variables (to persist put it in ~/.bash_profile (Mac))
+  
   ```bash
   export ANDROID_HOME=/usr/local/Cellar/android-sdk/<version>/
   export PATH=${PATH}:${ANDROID_HOME}/tools
   ```
+
 3.  Download Android dependencies using Android SDK Manager
     1.  Start Android SDK Manager with the following command
-    ```bash
-    android
-    ```
+
+      ```bash
+      android
+      ```
+
     2.  Tick and download the following entries:
         *   SDK Platform (Android 5.1.1)
         *   Intel x86 Atom_64 System Image (Android 5.1.1)
@@ -62,16 +66,20 @@
         *   Android SDK Build-Tools 23.0.1 (Tools)
 4.  Create and start a virtual device
     1.  Open Android Virtual Device Manager (AVD)
+
       ```bash
       android avd
       ```
+
     2.  Create a device choosing target 5.1.1 and the downloaded system Image
     3.  Start device
 5.  Start the app
+
   ```bash
   react-native android # only for first start
   react-native run-android
   ```
+
 ### Libraries
 *   i18n: Internationalisierung (<https://github.com/AlexanderZaytsev/react-native-i18n>)
 *   tbd: Storage
