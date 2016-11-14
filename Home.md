@@ -46,11 +46,10 @@
   ```
 
 2.  Set environment variables (to persist put it in ~/.bash_profile (Mac))
-
-```bash
-export ANDROID_HOME=/usr/local/Cellar/android-sdk/<version>/
-export PATH=${PATH}:${ANDROID_HOME}/tools
-```
+  ```bash
+  export ANDROID_HOME=/usr/local/Cellar/android-sdk/<version>/
+  export PATH=${PATH}:${ANDROID_HOME}/tools
+  ```
 3.  Download Android dependencies using Android SDK Manager
     1.  Start Android SDK Manager with the following command
     ```bash
