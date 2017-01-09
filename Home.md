@@ -100,14 +100,18 @@
 
 #### REST-API
 
-*   `POST WateringOfThings/microController`: Erstellt Microcontroller
-*   `GET WateringOfThings/microController/{controllerID}/plant`: Gibt alle Pflanzen zurück
-*   `GET WateringOfThings/microController/{controllerID}/plant/{id}`: Gibt diese eine Pflanze zurück
-*   `POST WateringOfThings/microController/{controllerID}/plant:` Neue Pflanze erstellen
-*   `DELETE WateringOfThings/microController/{controllerID}/plant/{id}`: Löscht Pflanze
-*   `POST WateringOfThings/microController/{controllerID}/plant/{id}/water/{waterAmount}`: Gießt Pflanze
-*   `GET WateringOfThings/microController/{controllerID}/plant/{id}/moisture`: Gibt alle Feuchtigkeitswerte der
-     Pflanze zurück
+Die Basis-URL für jeden Aufruf ist ``<host>/api/v1/``.
+
+| Typ    | URL                                                     | Beschreibung                                       |
+|--------|---------------------------------------------------------|----------------------------------------------------|
+| GET    | controller/<controllerID>/                              | Validierung der ID des Microcontrollers            |
+| GET    | controller/<controllerID>/plant/                        | Alle Pflanzen des Microcontrollers                 |
+| POST   | controller/<controllerID>/plant/                        | Erstellung einer neuen Pflanze                     |
+| GET    | controller/<controllerID>/plant/<plantID>               | Alle Informationen zu spezifischer Pflanze         |
+| PUT    | controller/<controllerID>/plant/<plantID>               | Updaten einer existierenden Pflanze                |
+| DELETE | controller/<controllerID>/plant/<plantID>/              | Löschen einer Pflanze                              |
+| GET    | controller/<controllerID>/plant/<plantID>/moisture      | Alle Feuchtigkeitswerte einer Pflanze              |
+| POST   | controller/<controllerID>/plant/<plantID/water/<amount> | Bewässerung einer Pflanze mit Menge in Millilitern |
 
 #### Async Methoden
 
